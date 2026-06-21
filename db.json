@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@test.com",
+      "password": "admin123"
+    },
+    {
+      "name": "test",
+      "email": "test@test.com",
+      "password": "test123",
+      "id": "O5c5jVST-j0"
+    },
+    {
+      "name": "Harsha",
+      "email": "harsha@test.com",
+      "password": "harsha123",
+      "id": "maHwIsR5C7Q"
+    },
+    {
+      "name": "John",
+      "email": "john@test.com",
+      "password": "john123",
+      "id": "YiWZlcTkLO8"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Pizza Palace UPDATED",
+      "address": "123 Main Street Updated",
+      "contact": "1111111111",
+      "description": "Now even better pizza!",
+      "id": "1"
+    },
+    {
+      "name": "Taco Town",
+      "address": "789 Elm Street",
+      "contact": "5551234567",
+      "description": "Authentic Mexican tacos",
+      "id": "ywlYf_ZUr7k"
+    },
+    {
+      "name": "Sushi Palace",
+      "address": "321 Cherry Lane",
+      "contact": "5559876543",
+      "description": "Fresh Japanese sushi",
+      "id": "UrPN-lNTswY"
+    },
+    {
+      "name": "Pachi Karam Dosa",
+      "address": "Munnekollala",
+      "contact": "9876543211",
+      "description": "Spicy Green chillies dosa",
+      "id": "hpnr5jeeyb8"
+    },
+    {
+      "name": "Tina Restaurant",
+      "address": "Marathahalli Multiplex",
+      "contact": "7485673621",
+      "description": "Special Podi Kaaram Dosa",
+      "id": "AkDVPlEQFjA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
